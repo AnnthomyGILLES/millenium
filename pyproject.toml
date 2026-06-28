@@ -45,6 +45,7 @@ preview = false
 
 [tool.mypy]
 python_version = "3.12"
+mypy_path = "src"
 files = ["src"]
 strict = false
 explicit_package_bases = true
